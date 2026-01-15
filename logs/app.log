@@ -1,0 +1,19 @@
+2026-01-15 12:15:09 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\User\eclipse-workspace\Java Developer\CuraHealthCare\Grid-docker.xml
+
+2026-01-15 12:15:20 INFO  TC001_VerifyBooking:31 - ***Starting TC001_verifyBooking******
+2026-01-15 12:15:20 INFO  TC001_VerifyBooking:33 - ****Logging in to application*****
+2026-01-15 12:15:21 INFO  TC001_VerifyBooking:40 - ****Selecting the dropdown****
+2026-01-15 12:15:22 INFO  TC001_VerifyBooking:55 - ***Finishing the TC001_VerifyBooking*******
+2026-01-15 12:39:45 INFO  TC001_VerifyBooking:31 - ***Starting TC001_verifyBooking******
+2026-01-15 12:39:45 INFO  TC001_VerifyBooking:33 - ****Logging in to application*****
+2026-01-15 12:39:47 INFO  TC001_VerifyBooking:40 - ****Selecting the dropdown****
+2026-01-15 12:39:48 INFO  TC001_VerifyBooking:55 - ***Finishing the TC001_VerifyBooking*******
+2026-01-15 12:41:58 INFO  TC001_VerifyBooking:31 - ***Starting TC001_verifyBooking******
+2026-01-15 12:41:58 INFO  TC001_VerifyBooking:33 - ****Logging in to application*****
+2026-01-15 12:42:00 INFO  TC001_VerifyBooking:40 - ****Selecting the dropdown****
+2026-01-15 12:42:01 INFO  TC001_VerifyBooking:55 - ***Finishing the TC001_VerifyBooking*******
+2026-01-15 12:54:11 INFO  TC001_VerifyBooking:31 - ***Starting TC001_verifyBooking******
+2026-01-15 12:54:11 INFO  TC001_VerifyBooking:33 - ****Logging in to application*****
+2026-01-15 12:54:13 INFO  TC001_VerifyBooking:40 - ****Selecting the dropdown****
+2026-01-15 12:54:13 INFO  TC001_VerifyBooking:55 - ***Finishing the TC001_VerifyBooking*******
